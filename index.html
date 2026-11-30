@@ -4,12 +4,14 @@
 <title>Match — AI сводит заказчика и исполнителя за минуты</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
 <style>
-:root{--bg:#fff;--fg:#0b0b0c;--mut:#5f6670;--line:#e5e7ea;--card:#f6f8f9;--ac:#00B0C8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#fff;--fg:#0b0b0c;--mut:#5f6670;--line:#e5e7ea;--card:#fff;--ac:#00B0C8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0c;--fg:#f4f5f6;--mut:#9aa3ad;--line:#26292d;--card:#151719}}
 :root[data-theme="dark"]{--bg:#0b0b0c;--fg:#f4f5f6;--mut:#9aa3ad;--line:#26292d;--card:#151719}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.5 Inter,Arial,sans-serif;max-width:100%;overflow-x:hidden}
+body{margin:0;background-color:#e9f3f5;background-image:radial-gradient(ellipse 90% 50% at 6% -14%,rgba(0,176,200,.13),transparent 58%),radial-gradient(ellipse 64% 42% at 100% -10%,rgba(0,176,200,.07),transparent 54%),linear-gradient(180deg,#f7fbfc 0%,#e9f3f5 100%);background-attachment:fixed;color:var(--fg);font:400 16px/1.5 Inter,Arial,sans-serif;max-width:100%;overflow-x:hidden}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background-color:#101618;background-image:radial-gradient(ellipse 90% 50% at 6% -14%,rgba(0,176,200,.16),transparent 58%),linear-gradient(180deg,#141c1f 0%,#0b0e10 100%)}}
+:root[data-theme="dark"] body{background-color:#101618;background-image:radial-gradient(ellipse 90% 50% at 6% -14%,rgba(0,176,200,.16),transparent 58%),linear-gradient(180deg,#141c1f 0%,#0b0e10 100%)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
 header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
